@@ -21,7 +21,7 @@ window.SAANJH = {
     phone: "7013784922",
     phoneDisplay: "+91 70137 84922",
     whatsappDigits: "917013784922",
-    email: "connect@shraddhasahu.in",
+    email: "saanjhbyshraddha@gmail.com",
     instagramHandle: "saanjhbyshraddha",
     instagramUrl: "https://www.instagram.com/saanjhbyshraddha/",
   },
